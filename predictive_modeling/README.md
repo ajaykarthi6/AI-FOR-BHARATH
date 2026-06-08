@@ -43,3 +43,6 @@ python predictive_model.py
 ## Expected Outcome
 
 Gain experience in supervised learning and model evaluation by comparing three ML algorithms across accuracy, cross-validation scores, confusion matrices, and ROC-AUC metrics.
+
+---
+> Pushed to `predictive-modeling-using-ML` repository — June 2026
